@@ -130,26 +130,20 @@ A curated list of the best open-source AI text-to-visual generation software, te
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The AI visual generation, presentation, and diagramming SaaS market sits at a **$12B+ combined footprint**—spanning a **$6B+** diagramming & visual collaboration segment (growing ~9–10% CAGR) and a rapidly scaling AI presentation segment projected to reach **$6B+ by 2030** (~20–25% CAGR). The sector is **moderately fragmented with accelerating consolidation**: low-barrier LLM wrappers and niche AI-native startups (e.g., Gamma, Napkin AI, Eraser.io) compete alongside incumbent productivity suites (Microsoft Copilot, Google Gemini) and horizontal visual platforms (Canva, Miro) that are absorbing point solutions.
 
-* [Napkin AI](https://napkin.ai) - AI visual storytelling platform that instantly transforms plain-text paragraphs and notes into editable diagrams, flowcharts, mind maps, and infographics.
-
-* [Gamma](https://gamma.app) - AI-powered presentation, document, and webpage generator that turns text prompts or outlines into polished, interactive slide decks in seconds.
-
-* [Eraser.io (DiagramGPT)](https://eraser.io) - Technical design and documentation workspace for engineering teams featuring DiagramGPT to generate architecture diagrams, ERDs, and sequence flows from text or code.
-
-* [Whimsical AI](https://whimsical.com) - Collaborative visual workspace offering AI-powered flowchart, mind map, sequence diagram, and sticky-note generation from text prompts.
-
-* [Miro AI (Miro Assist)](https://miro.com) - Visual collaboration canvas integrating generative AI to create diagrams, mind maps, sticky-note clusters, product briefs, and prototypes from prompts.
-
-* [Canva Magic Design](https://canva.com) - All-in-one visual communication platform featuring Magic Design to turn text prompts and media into presentations, social graphics, posters, and videos.
-
-* [Piktochart AI](https://piktochart.com) - AI-powered infographic and visual communication tool converting text prompts, articles, and documents into customizable infographics, reports, and banners.
-
-* [Venngage AI](https://venngage.com) - Design platform featuring an AI Infographic Generator and DesignAI to transform raw text and data into accessible business infographics and charts.
-
-* [Presentations.AI](https://presentations.ai) - Generative AI presentation builder creating brand-aligned pitch decks, timelines, and visual slides from short prompts or documents.
-
-* [VisualNote AI](https://visualnote.ai) - AI visual note-taking and concept-mapping assistant that converts unstructured notes and study materials into structured visual diagrams.
-
-* [Beautiful.ai](https://beautiful.ai) - Smart presentation software with DesignerBot AI that automatically applies layout rules and visual hierarchy as you add text content.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / ARR) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Canva Magic Design](https://canva.com) | All-in-one visual communication platform featuring Magic Design to turn text prompts and media into presentations, social graphics, posters, and videos. | $15/mo (Pro) | **Forever-free:** ~20 AI uses/mo, 1 Brand Kit (3 colors), no Magic Resize or Background Remover | ~$26B–$35B valuation (~$4B ARR) |
+| [Gamma](https://gamma.app) | AI-powered presentation, document, and webpage generator that turns text prompts or outlines into polished, interactive slide decks in seconds. | $8/mo (Plus) | **Forever-free:** 400 one-time AI credits, up to 10 slides/prompt, Gamma branding | $2.1B valuation ($100M+ ARR) |
+| [Miro AI (Miro Assist)](https://miro.com) | Visual collaboration canvas integrating generative AI to create diagrams, mind maps, sticky-note clusters, product briefs, and prototypes from prompts. | $8/user/mo billed annually (Starter) | **Forever-free:** 3 active editable boards, public-only boards, restricted AI credits | ~$1.36B–$1.79B EV (~$600M ARR) |
+| [Beautiful.ai](https://beautiful.ai) | Smart presentation software with DesignerBot AI that automatically applies layout rules and visual hierarchy as you add text content. | $12/mo billed annually (Pro) | **14-day free trial:** Credit card required upfront; auto-renews into paid plan if not canceled | ~$250M–$500M valuation (~$13M–$15M+ ARR) |
+| [Whimsical AI](https://whimsical.com) | Collaborative visual workspace offering AI-powered flowchart, mind map, sequence diagram, and sticky-note generation from text prompts. | $10/editor/mo billed annually (Pro) | **Forever-free:** 50 new board objects & 50 doc blocks/mo, watermarked exports | ~$120M valuation (~$7.5M ARR) |
+| [Napkin AI](https://napkin.ai) | AI visual storytelling platform that instantly transforms plain-text paragraphs and notes into editable diagrams, flowcharts, mind maps, and infographics. | $9/user/mo billed annually (Plus) | **Forever-free:** 500 AI credits/week, watermarked PNG/PDF exports, no PPT/SVG | ~$19.5M raised (Private, ARR undisclosed) |
+| [Piktochart AI](https://piktochart.com) | AI-powered infographic and visual communication tool converting text prompts, articles, and documents into customizable infographics, reports, and banners. | $10–$14/user/mo billed annually (Pro) | **Forever-free:** 2 lifetime PNG downloads, 60 one-time AI credits, 1 GB storage | ~$5.4M–$9.8M ARR (Acquired by ThriveCart) |
+| [Eraser.io (DiagramGPT)](https://eraser.io) | Technical design and documentation workspace for engineering teams featuring DiagramGPT to generate architecture diagrams, ERDs, and sequence flows from text or code. | $45/member/mo billed annually (Business) | **Forever-free:** 3 files/canvases, 3 total AI credits, 7-day version history | ~$2.8M ARR (Private) |
+| [Presentations.AI](https://presentations.ai) | Generative AI presentation builder creating brand-aligned pitch decks, timelines, and visual slides from short prompts or documents. | ~$198/yr (~$16.50/mo, Pro) | **30-day starter:** 200–400 credits (~20–40 slides), no free `.pptx` exports | ~$2.6M ARR ($3M Seed) |
+| [Venngage AI](https://venngage.com) | Design platform featuring an AI Infographic Generator and DesignAI to transform raw text and data into accessible business infographics and charts. | $10/seat/mo billed annually (Premium) | **Forever-free:** 5 active designs, 80 daily AI credits, 6 image uploads, no downloads | Bootstrapped (Private, ARR undisclosed) |
+| [VisualNote AI](https://visualnote.ai) | AI visual note-taking and concept-mapping assistant that converts unstructured notes and study materials into structured visual diagrams. | Weekly/yearly Pro or one-off credit packs | **Forever-free:** 1 generation/day, 2 scans/URLs/day, 1K watermarked exports | Indie / Solo-developer (Private, ARR undisclosed) |
